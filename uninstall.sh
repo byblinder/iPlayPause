@@ -1,7 +1,7 @@
 #!/bin/bash
 # iPlayPause uninstaller: removes the Spoon and its lines from init.lua.
 # Hammerspoon and nowplaying-cli are left installed.
-# Usage: curl -fsSL https://raw.githubusercontent.com/urbaneeex/iPlayPause/main/uninstall.sh | bash
+# Usage: curl -fsSL https://raw.githubusercontent.com/byblinder/iPlayPause/main/uninstall.sh | bash
 set -euo pipefail
 
 HS_DIR="$HOME/.hammerspoon"
