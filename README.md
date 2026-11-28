@@ -18,7 +18,7 @@ Make the Mac **Play/Pause** key open the music app you actually use (YouTube Mus
 2. Paste this line and press Enter:
 
    ```sh
-   curl -fsSL https://raw.githubusercontent.com/urbaneeex/iPlayPause/main/install.sh | bash
+   curl -fsSL https://raw.githubusercontent.com/byblinder/iPlayPause/main/install.sh | bash
    ```
 
 3. If it asks for your Mac password, type it and press Enter (nothing shows while you type). This only happens when [Homebrew](https://brew.sh) has to be installed first.
@@ -78,7 +78,7 @@ open hammerspoon://iplaypause-show-icon
 ## Uninstall
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/urbaneeex/iPlayPause/main/uninstall.sh | bash
+curl -fsSL https://raw.githubusercontent.com/byblinder/iPlayPause/main/uninstall.sh | bash
 ```
 
 The Play/Pause key goes back to the macOS default.
@@ -90,7 +90,7 @@ iPlayPause is a Hammerspoon Spoon. Manual install:
 ```sh
 brew install --cask hammerspoon
 brew install nowplaying-cli
-git clone https://github.com/urbaneeex/iPlayPause.git
+git clone https://github.com/byblinder/iPlayPause.git
 mkdir -p ~/.hammerspoon/Spoons
 ln -s "$PWD/iPlayPause/iPlayPause.spoon" ~/.hammerspoon/Spoons/iPlayPause.spoon
 ```

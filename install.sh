@@ -1,10 +1,10 @@
 #!/bin/bash
 # iPlayPause installer: sets up Homebrew (if missing), Hammerspoon,
 # nowplaying-cli and the Spoon.
-# Usage: curl -fsSL https://raw.githubusercontent.com/urbaneeex/iPlayPause/main/install.sh | bash
+# Usage: curl -fsSL https://raw.githubusercontent.com/byblinder/iPlayPause/main/install.sh | bash
 set -euo pipefail
 
-REPO_RAW="https://raw.githubusercontent.com/urbaneeex/iPlayPause/main"
+REPO_RAW="https://raw.githubusercontent.com/byblinder/iPlayPause/main"
 HS_DIR="$HOME/.hammerspoon"
 SPOON_DIR="$HS_DIR/Spoons/iPlayPause.spoon"
 INIT="$HS_DIR/init.lua"
